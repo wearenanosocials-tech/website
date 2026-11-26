@@ -73,6 +73,7 @@ export const aboutPageQuery = groq`
     heroEyebrow,
     heroTitle,
     heroSubtitle,
+    foundationHeading,
     pillars,
     teamMembers,
     faqs
@@ -96,6 +97,9 @@ export const creatorsPageQuery = groq`
     heroHeadingWhite,
     heroHeadingYellow,
     heroSubtitle,
+    clanHeading,
+    clanSubtitle,
+    closingSubtitle,
     fees
   }
 `;

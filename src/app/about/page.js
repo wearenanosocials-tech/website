@@ -23,24 +23,24 @@ export default function AboutPage() {
 
   const pillars = [
     {
-      title: "Creator Collaboration",
+      title: "One brief, many creators.",
       icon: Users,
-      body: "We help brands activate relevant creators around a shared campaign brief, objective and message. Instead of managing disconnected collaborations, brands can coordinate creator participation around one goal.",
+      body: "The old way was one big name and a fee. Here you write one brief, and many creators pick it up, each telling it in their own voice to people who already listen to them.",
     },
     {
-      title: "Synchronized Distribution",
+      title: "Everyone posts in the same window.",
       icon: Radio,
-      body: "We coordinate how campaign content is distributed across participating creators and their social channels, helping a brand's message travel beyond a single account.",
+      body: "Twenty posts spread over two months disappear. Twenty in the same week get noticed, and they keep turning up when someone searches your name later.",
     },
     {
-      title: "Attention Orchestration",
+      title: "You hold the controls.",
       icon: Sliders,
-      body: "We bring structure to how creator participation and campaign distribution work together, helping brands make more deliberate use of audience attention.",
+      body: "You set the brief, the budget and the posting date from your own dashboard. The engine matches creators to it and pays them when the work is in.",
     },
     {
-      title: "Campaign Performance",
+      title: "Every creator, measured on their own.",
       icon: BarChart4,
-      body: "We help brands evaluate campaign activity and performance so they can understand what happened, learn from the results and make better decisions about future campaigns.",
+      body: "Views, comments, shares and clicks land per creator as they happen. Creators are graded on how people respond, with follower count weighted least, so your next campaign starts from what actually moved people.",
     },
   ];
 
@@ -94,7 +94,7 @@ export default function AboutPage() {
     },
     {
       q: "Do I need a big following to join as a creator?",
-      a: "No. Your grade is based on how much your audience responds to your work, not how many followers you have. A smaller, engaged audience can take you a long way.",
+      a: "No. Your grade is based on how much your audience responds to your work, not how many followers you have. An audience that actually responds can take you a long way.",
     },
     {
       q: "What does a campaign cost?",
@@ -110,7 +110,25 @@ export default function AboutPage() {
     },
     {
       q: "How do I get started?",
-      a: "Brands can start a campaign or book a demo. Creators can register to join the network. Pick your path above.",
+      a: (
+        <>
+          Brands:{" "}
+          <a
+            href="https://app.nanosocials.com/signup"
+            className="text-[#fed701] underline underline-offset-4 hover:text-[#ffe763] transition-colors"
+          >
+            create a campaign
+          </a>{" "}
+          and you can brief creators the same day. Creators: create your account at{" "}
+          <a
+            href="https://app.nanosocials.com/signup"
+            className="text-[#fed701] underline underline-offset-4 hover:text-[#ffe763] transition-colors"
+          >
+            app.nanosocials.com/signup
+          </a>{" "}
+          and link your socials.
+        </>
+      ),
     },
   ];
 
@@ -126,7 +144,7 @@ export default function AboutPage() {
             About Nanosocials
           </p>
           <h1 className="nano-pixel text-4xl sm:text-5xl lg:text-6xl font-normal leading-[1.05] tracking-[0.02em] text-white mb-6">
-            Collaboration engine for <span className="text-[#fed701]">audience attention.</span>
+            Collaboration infrastructure <span className="text-[#fed701]">for attention.</span>
           </h1>
           <p className="font-['Mona_Sans',sans-serif] text-lg sm:text-xl leading-8 text-[#a9a4a0] m-0">
             Nanosocials was built to replace the chaotic spreadsheet-and-DM approach to creator marketing. We connect brands with verified, performance-graded creators through synchronized waves that build durable social proof.
@@ -141,7 +159,7 @@ export default function AboutPage() {
             Our Foundation
           </p>
           <h2 className="nano-pixel text-3xl sm:text-4xl font-normal leading-[1.05] tracking-[0.02em] text-white mb-12">
-            More than finding creators. <span className="text-[#fed701]">We make campaigns worth it.</span>
+            One brief in. <span className="text-[#fed701]">A wall of creators out.</span>
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

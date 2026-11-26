@@ -2,7 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   metadataBase: new URL("https://nanosocials.com"),
-  title: "Nanosocials: Open a campaign. Watch creators run it.",
+  title: "Nanosocials: Create a campaign. Watch creators run it.",
   description:
     "Collaboration infrastructure for attention. Where brands put a real brief in front of real creators, see exactly what each one drives, and pay for what moves.",
   keywords: [
@@ -20,13 +20,19 @@ export const metadata = {
     apple: "/images/nano-logo.svg",
   },
   openGraph: {
-    title: "Nanosocials: Open a campaign. Watch creators run it.",
+    title: "Nanosocials: Create a campaign. Watch creators run it.",
     description:
       "Collaboration infrastructure for attention. Where brands put a real brief in front of real creators, see exactly what each one drives, and pay for what moves.",
     url: "https://nanosocials.com",
     siteName: "Nanosocials",
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Nanosocials: Create a campaign. Watch creators run it.",
+    description:
+      "Collaboration infrastructure for attention. Where brands put a real brief in front of real creators, see exactly what each one drives, and pay for what moves.",
   },
 };
 

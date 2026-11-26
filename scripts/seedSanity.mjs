@@ -149,11 +149,11 @@ const homePage = {
   _id: "homePage",
   _type: "homePage",
   heroEyebrow: "COLLABORATION INFRASTRUCTURE FOR ATTENTION",
-  heroTitleWhite: "OPEN A CAMPAIGN.",
+  heroTitleWhite: "CREATE A CAMPAIGN.",
   heroTitleYellow: "WATCH CREATORS RUN IT.",
   heroSubtitle:
     "Where brands put a real brief in front of real creators, see exactly what each one drives, and pay for what moves.",
-  heroCtaText: "Open a campaign",
+  heroCtaText: "Create a campaign",
   proofCards: [
     {
       _key: "stat1",
@@ -190,8 +190,8 @@ const homePage = {
     {
       _key: "s1",
       stepNumber: "01",
-      title: "Open your brief",
-      description: "Define your product, target audience, angle, and budget wave in 3 minutes.",
+      title: "Create a campaign",
+      description: "Set the brief, the platforms, how many creators, the budget. Pick content, traffic, or both.",
     },
     {
       _key: "s2",
@@ -220,7 +220,7 @@ const homePage = {
   ],
   closingCtaHeadline: "READY TO RUN YOUR CAMPAIGN?",
   closingCtaSubtitle:
-    "Put your brief in front of hundreds of verified creators today. Transparent pricing, verified reach, zero retainer waste.",
+    "Stop buying posts you cannot measure. Create a campaign, pick your creators, and watch the numbers land in real time.",
 };
 
 // 4. About Page Document
@@ -228,29 +228,30 @@ const aboutPage = {
   _id: "aboutPage",
   _type: "aboutPage",
   heroEyebrow: "ABOUT NANOSOCIALS // INFRASTRUCTURE FOR ATTENTION",
-  heroTitle: "THE SYSTEM BEHIND SYNCHRONIZED REACH.",
+  heroTitle: "COLLABORATION INFRASTRUCTURE FOR ATTENTION.",
   heroSubtitle:
     "Nanosocials is collaboration infrastructure designed to turn fragmented creator attention into coordinated, high-impact campaign distribution across Africa.",
+  foundationHeading: "ONE BRIEF IN. A WALL OF CREATORS OUT.",
   pillars: [
     {
       _key: "pil1",
-      title: "Creator Collaboration",
-      body: "We help brands activate relevant creators around a shared campaign brief, objective and message. Instead of managing disconnected collaborations, brands can coordinate creator participation around one goal.",
+      title: "One brief, many creators.",
+      body: "The old way was one big name and a fee. Here you write one brief, and many creators pick it up, each telling it in their own voice to people who already listen to them.",
     },
     {
       _key: "pil2",
-      title: "Synchronized Distribution",
-      body: "We coordinate how campaign content is distributed across participating creators and their social channels, helping a brand's message travel beyond a single account.",
+      title: "Everyone posts in the same window.",
+      body: "Twenty posts spread over two months disappear. Twenty in the same week get noticed, and they keep turning up when someone searches your name later.",
     },
     {
       _key: "pil3",
-      title: "Attention Orchestration",
-      body: "We bring structure to how creator participation and campaign distribution work together, helping brands make more deliberate use of audience attention.",
+      title: "You hold the controls.",
+      body: "You set the brief, the budget and the posting date from your own dashboard. The engine matches creators to it and pays them when the work is in.",
     },
     {
       _key: "pil4",
-      title: "Campaign Performance",
-      body: "We help brands evaluate campaign activity and performance so they can understand what happened, learn from the results and make better decisions about future campaigns.",
+      title: "Every creator, measured on their own.",
+      body: "Views, comments, shares and clicks land per creator as they happen. Creators are graded on how people respond, with follower count weighted least, so your next campaign starts from what actually moved people.",
     },
   ],
   teamMembers: [
@@ -312,7 +313,7 @@ const aboutPage = {
       _key: "faq5",
       question: "Do I need a big following to join as a creator?",
       answer:
-        "No. Your grade is based on how much your audience responds to your work, not how many followers you have. A smaller, engaged audience can take you a long way.",
+        "No. Your grade is based on how much your audience responds to your work, not how many followers you have. An audience that actually responds can take you a long way.",
     },
     {
       _key: "faq6",
@@ -324,7 +325,19 @@ const aboutPage = {
       _key: "faq7",
       question: "Can I use the content in my own ads?",
       answer:
-        "Yes. All content created through Nano campaigns includes organic digital usage rights for paid ads and brand handles.",
+        "Only within the rights you agree for the campaign. Confirm paid use, the channels and how long you can run it before you use a creator's content as an ad.",
+    },
+    {
+      _key: "faq8",
+      question: "Does a campaign guarantee sales?",
+      answer:
+        "No. Nano gets you attention and shows you how it performed. Any specific target is written into your agreement, along with how it will be measured.",
+    },
+    {
+      _key: "faq9",
+      question: "How do I get started?",
+      answer:
+        "Brands: create a campaign and you can brief creators the same day. Creators: create your account at app.nanosocials.com/signup and link your socials.",
     },
   ],
 };
@@ -333,38 +346,31 @@ const aboutPage = {
 const brandsPage = {
   _id: "brandsPage",
   _type: "brandsPage",
-  heroHeadingWhite: "WHAT A CAMPAIGN COSTS.",
-  heroHeadingYellow: "BEFORE YOU OPEN IT.",
+  heroHeadingWhite: "YOUR CAMPAIGN.",
+  heroHeadingYellow: "OUR ENGINE.",
   heroSubtitle:
-    "No opaque markups. Every naira goes to the creators moving your brief, with a flat platform fee on top. Pick your format and tier.",
+    "Everything you need to run creator campaigns on purpose: graded creators, briefs in their own voice, live numbers, automatic payouts. One platform, start to finish.",
   pricingTiers: [
-    {
-      _key: "pt1",
-      tierName: "CONTENT CAMPAIGNS",
-      price: "≈ ₦45,000",
-      description:
-        "Flat fee per creator. Built for conversation, creative variety, and authentic word-of-mouth resonance.",
-    },
     {
       _key: "pt2",
       tierName: "TRAFFIC CAMPAIGNS",
-      price: "₦25 – ₦50",
+      price: "₦25 to ₦50",
       description:
-        "Per verified unique click. Transparent click attribution via trackable creator links.",
+        "Per verified click.",
     },
     {
       _key: "pt3",
       tierName: "PLATFORM FEE",
-      price: "20%",
+      price: "7.5%",
       description:
-        "Applied to total campaign spend. Covers creator grading, escrow, workflow tooling, and live reporting.",
+        "Capped at ₦500,000.",
     },
     {
       _key: "pt4",
       tierName: "COMMITMENT",
-      price: "₦0",
+      price: "None",
       description:
-        "No monthly agency retainers. No annual contracts. Pay only when you deploy a live campaign.",
+        "No retainers, no lock-in.",
     },
   ],
   ladderNotes:
@@ -375,10 +381,15 @@ const brandsPage = {
 const creatorsPage = {
   _id: "creatorsPage",
   _type: "creatorsPage",
-  heroHeadingWhite: "WHAT YOU EARN.",
-  heroHeadingYellow: "HOW YOU LEVEL UP.",
+  heroHeadingWhite: "YOU ARE NOT",
+  heroHeadingYellow: "TOO SMALL.",
   heroSubtitle:
-    "We do not care how many followers you had three years ago. We pay for what you move now. Clear grades, transparent fees, same-day payouts.",
+    "Nano does not care how many followers you have. We care how you move people. Get chosen for your craft, get real brand work, get paid.",
+  clanHeading: "PULL UP. YOUR PEOPLE ARE HERE.",
+  clanSubtitle:
+    "Somebody in here has fought the same bad lighting and second-guessed the same caption. Ask them anything.",
+  closingSubtitle:
+    "Create your account now. The next brief could have your name on it.",
   fees: [
     {
       _key: "g1",
@@ -430,11 +441,11 @@ const contactPage = {
   heroEyebrow: "CONNECT WITH NANOSOCIALS",
   heroTitle: "Get in touch. Good campaigns deserve to travel.",
   heroSubtitle:
-    "Whether you are launching a product drop, looking to activate 20 creators simultaneously, or wanting to join our 500 graded Ninjas — our campaign directors are ready.",
+    "Launching a product drop or putting 20 creators on one brief? Tell us what you need, and we'll reply within 24 hours.",
   email: "info@nanosocials.com",
   addressTitle: "HQ & Creator Studio",
   addressLocation: "Lagos, Nigeria",
-  responseSla: "Under 4 hours (Mon-Sat, 8am-8pm WAT)",
+  responseSla: "Within 24 Hours (Monday to Friday, 9am to 6pm WAT)",
 };
 
 // 8. Site Settings Document
@@ -442,7 +453,7 @@ const siteSettings = {
   _id: "siteSettings",
   _type: "siteSettings",
   title: "Nanosocials",
-  tagline: "Open a campaign. Watch creators run it.",
+  tagline: "Create a campaign. Watch creators run it.",
   contactEmail: "info@nanosocials.com",
   proofNumbers: "500+ Graded Creators • 100% Verified Reach • ₦0 Retainers",
 };

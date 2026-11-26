@@ -4,7 +4,6 @@ import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CampaignModal from "@/components/CampaignModal";
-import NinjaModal from "@/components/NinjaModal";
 
 // Pixel art 12x12 SVG icon paths
 const ICONS = {
@@ -255,7 +254,6 @@ function PricingIcon({ type }) {
 
 export default function BrandsPage() {
   const [campaignModalOpen, setCampaignModalOpen] = useState(false);
-  const [ninjaModalOpen, setNinjaModalOpen] = useState(false);
 
   // Section 4 interactive rule options state
   const [selectedPrep, setSelectedPrep] = useState("5 days");
@@ -312,13 +310,6 @@ export default function BrandsPage() {
 
   const prices = [
     {
-      label: "Content campaigns",
-      value: "≈₦45,000",
-      note: "Per creator, set by grade.",
-      icon: "/speech-bubble.png",
-      tone: "default",
-    },
-    {
       label: "Traffic campaigns",
       value: "₦25 to ₦50",
       note: "Per verified click.",
@@ -346,7 +337,6 @@ export default function BrandsPage() {
       {/* Navbar with active page 'For brands' */}
       <Navbar
         onOpenCampaign={() => setCampaignModalOpen(true)}
-        onOpenNinja={() => setNinjaModalOpen(true)}
       />
 
       {/* -------------------- SECTION 1: HERO -------------------- */}
@@ -365,12 +355,12 @@ export default function BrandsPage() {
           </p>
           <div className="flex flex-wrap gap-4">
             <a
-              href="https://app.nanosocials.com"
+              href="https://app.nanosocials.com/signup"
               target="_blank"
               rel="noopener noreferrer"
               className="nano-btn nano-btn--primary nano-btn--lg nano-notch-sm inline-flex items-center gap-3 cursor-pointer"
             >
-              <span>Open a campaign</span>
+              <span>Create a campaign</span>
               <PixelIcon name="arrow-right" size={16} />
             </a>
             <a
@@ -418,7 +408,7 @@ export default function BrandsPage() {
             </div>
           </div>
           <p className="m-0 font-pixel text-[13px] tracking-[0.08em] uppercase text-[#a9a4a0]">
-            Sample wave. Illustrative creators.
+            Sample campaign. Illustrative creators.
           </p>
         </div>
       </section>
@@ -536,7 +526,7 @@ export default function BrandsPage() {
                 Or both at once
               </h3>
               <p className="m-0 text-[#ffffff] text-base leading-6">
-                Attach a click pool to a content wave and do both at once.
+                Attach a click pool to a content campaign and get the talk and the clicks from one launch.
               </p>
             </NanoFrame>
           </div>
@@ -643,7 +633,7 @@ export default function BrandsPage() {
           <h2 className="nano-pixel mb-12 font-normal text-3xl sm:text-4xl lg:text-[40px] leading-[1.1] tracking-[0.02em] text-[#ffffff]">
             Pricing, <span className="nano-hl text-[#fed701]">plainly.</span>
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {prices.map((p) => (
               <div key={p.label} className="nano-lift h-full">
                 <NanoFrame tone={p.tone} className="h-full">
@@ -693,12 +683,12 @@ export default function BrandsPage() {
                   <span className="nano-hl text-[#fed701]">start to finish.</span>
                 </h2>
                 <a
-                  href="https://app.nanosocials.com"
+                  href="https://app.nanosocials.com/signup"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="nano-btn nano-btn--primary nano-btn--lg nano-notch-sm inline-flex items-center gap-3 cursor-pointer"
                 >
-                  <span>Open a campaign</span>
+                  <span>Create a campaign</span>
                   <PixelIcon name="arrow-right" size={16} />
                 </a>
               </div>
@@ -714,10 +704,6 @@ export default function BrandsPage() {
       <CampaignModal
         isOpen={campaignModalOpen}
         onClose={() => setCampaignModalOpen(false)}
-      />
-      <NinjaModal
-        isOpen={ninjaModalOpen}
-        onClose={() => setNinjaModalOpen(false)}
       />
     </main>
   );

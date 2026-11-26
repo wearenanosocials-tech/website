@@ -75,7 +75,7 @@ export default function Discoverability() {
                         &quot;How Mainstack V4 changed the way Lagos freelancers invoice...&quot;
                       </p>
                       <p className="text-xs text-[#a9a4a0] mt-1 m-0">
-                        By @creator_g4 • 16.7K views • 37.6% engagement
+                        By @creator_g4
                       </p>
                     </div>
 
@@ -87,7 +87,7 @@ export default function Discoverability() {
                         &quot;Full walkthrough of the new Mainstack app update&quot;
                       </p>
                       <p className="text-xs text-[#a9a4a0] mt-1 m-0">
-                        By @creator_g3 • 8.2K views • 18.2% engagement
+                        By @creator_g3
                       </p>
                     </div>
                   </div>

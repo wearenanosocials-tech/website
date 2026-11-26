@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 
 export default function AnimatedHeadline() {
-  const finalPart1 = "Open a campaign. ";
+  const finalPart1 = "Create a campaign. ";
   const finalPart2 = "Watch creators run it.";
   const fullFinalText = finalPart1 + finalPart2;
 
@@ -44,7 +44,7 @@ export default function AnimatedHeadline() {
       className="relative min-h-[90px] sm:min-h-[110px] md:min-h-[125px] lg:min-h-[148px] flex items-center justify-center cursor-pointer select-none"
     >
       <h1 className="nano-pixel text-4xl sm:text-5xl md:text-6xl lg:text-[72px] font-normal leading-[0.98] tracking-[0.02em] text-white m-0 text-center relative inline-block">
-        {/* Part 1: "Open a campaign. " */}
+        {/* Part 1: "Create a campaign. " */}
         <span className="text-white">
           {fullFinalText.slice(0, Math.min(typeProgress, finalPart1.length))}
         </span>

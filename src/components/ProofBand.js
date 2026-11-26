@@ -139,7 +139,7 @@ export default function ProofBand() {
               </div>
 
               <p className="font-['Mona_Sans',sans-serif] text-xs sm:text-sm leading-5 text-[#a9a4a0] mt-6 pt-4 border-t border-[#1f1b1c]">
-                Figures from real campaigns, updated each quarter as the network grows. Instagram average from HypeAuditor, State of Influencer Marketing 2025.
+                Figures from real campaigns, updated each quarter as the network grows. Instagram average for 2024, from HypeAuditor&apos;s State of Influencer Marketing 2025.
               </p>
             </div>
           </div>

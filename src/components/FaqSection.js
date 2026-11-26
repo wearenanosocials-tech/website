@@ -25,7 +25,7 @@ export default function FaqSection() {
     },
     {
       q: "Do I need a big following to join as a creator?",
-      a: "No. Your grade is based on how much your audience actually responds to your work (views, comments, likes, shares, retention), not how many followers you have. A tight, loyal community can earn you more than a huge, disengaged account.",
+      a: "No. Your grade is based on how much your audience responds to your work, not how many followers you have. An audience that actually responds can take you a long way.",
     },
     {
       q: "What does a campaign cost?",
@@ -41,7 +41,25 @@ export default function FaqSection() {
     },
     {
       q: "How do I get started?",
-      a: "Brands can open a campaign brief online or talk to our strategy team. Creators can apply to join the Ninjas network and start receiving campaign invitations.",
+      a: (
+        <>
+          Brands:{" "}
+          <a
+            href="https://app.nanosocials.com/signup"
+            className="underline underline-offset-2 font-semibold text-[#111111] hover:text-[#bb5f04]"
+          >
+            create a campaign
+          </a>{" "}
+          and you can brief creators the same day. Creators: create your account at{" "}
+          <a
+            href="https://app.nanosocials.com/signup"
+            className="underline underline-offset-2 font-semibold text-[#111111] hover:text-[#bb5f04]"
+          >
+            app.nanosocials.com/signup
+          </a>{" "}
+          and link your socials.
+        </>
+      ),
     },
   ];
 

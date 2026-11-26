@@ -13,7 +13,7 @@ export const siteSettingsType = {
       name: "tagline",
       title: "Tagline",
       type: "string",
-      initialValue: "You run it. We built the rails.",
+      initialValue: "Create a campaign. Watch creators run it.",
     },
     {
       name: "contactEmail",

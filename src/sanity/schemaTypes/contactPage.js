@@ -23,7 +23,7 @@ export const contactPageType = defineType({
       type: "text",
       rows: 3,
       initialValue:
-        "Whether you are launching a product drop, looking to activate 20 creators simultaneously, or wanting to join our 500 graded Ninjas — our campaign directors are ready.",
+        "Launching a product drop or putting 20 creators on one brief? Tell us what you need, and we'll reply within 24 hours.",
     }),
     defineField({
       name: "email",
@@ -45,9 +45,9 @@ export const contactPageType = defineType({
     }),
     defineField({
       name: "responseSla",
-      title: "Response SLA",
+      title: "Reply Time",
       type: "string",
-      initialValue: "Under 4 hours (Mon-Sat, 8am-8pm WAT)",
+      initialValue: "Within 24 Hours (Monday to Friday, 9am to 6pm WAT)",
     }),
   ],
 });

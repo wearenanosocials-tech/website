@@ -75,15 +75,15 @@ export default function NinjasClan({ onOpenNinja }) {
             </div>
 
             <div className="pt-2">
-              <button
-                onClick={onOpenNinja}
+              <a
+                href="https://app.nanosocials.com/signup"
                 className="ugency-btn-primary shadow-md shadow-black/10"
               >
                 <span>Become a Ninja</span>
                 <div className="w-5 h-5 rounded-full bg-white text-[#111111] flex items-center justify-center text-xs">
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </div>
-              </button>
+              </a>
             </div>
           </div>
         </div>

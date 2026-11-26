@@ -13,7 +13,7 @@ export const brandsPageType = {
       name: "heroHeadingYellow",
       title: "Hero Heading (Yellow text)",
       type: "string",
-      initialValue: "OUR RAILS.",
+      initialValue: "OUR ENGINE.",
     },
     {
       name: "heroSubtitle",
@@ -25,7 +25,7 @@ export const brandsPageType = {
     },
     {
       name: "pricingTiers",
-      title: "Pricing Tiers (4 Cards)",
+      title: "Pricing Tiers (3 Cards)",
       type: "array",
       of: [
         {

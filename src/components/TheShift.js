@@ -54,7 +54,7 @@ export default function TheShift() {
                         </span>
                       </div>
                       <p className="font-['Mona_Sans',sans-serif] text-base leading-7 text-white m-0">
-                        A brand opens a campaign and sets the brief. Matched creators pick it up. They post, in their own voice, to their own people. Every view, comment and share lands back in one place, tied to the creator who earned it. You watch the campaign happen. Then you run the next one sharper.
+                        A brand creates a campaign and sets the brief. Matched creators pick it up. They post, in their own voice, to their own people. Every view, comment and share lands back in one place, tied to the creator who earned it. You watch the campaign happen. Then you run the next one sharper.
                       </p>
                     </div>
                   </div>

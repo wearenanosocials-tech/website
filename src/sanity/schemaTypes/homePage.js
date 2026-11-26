@@ -15,7 +15,7 @@ export const homePageType = defineType({
       name: "heroTitleWhite",
       title: "Hero Title (White Part)",
       type: "string",
-      initialValue: "OPEN A CAMPAIGN.",
+      initialValue: "CREATE A CAMPAIGN.",
     }),
     defineField({
       name: "heroTitleYellow",
@@ -35,7 +35,7 @@ export const homePageType = defineType({
       name: "heroCtaText",
       title: "Hero CTA Button Text",
       type: "string",
-      initialValue: "Open a campaign",
+      initialValue: "Create a campaign",
     }),
     defineField({
       name: "proofCards",

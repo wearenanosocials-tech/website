@@ -15,7 +15,7 @@ export const aboutPageType = defineType({
       name: "heroTitle",
       title: "Hero Title",
       type: "string",
-      initialValue: "THE SYSTEM BEHIND SYNCHRONIZED REACH.",
+      initialValue: "COLLABORATION INFRASTRUCTURE FOR ATTENTION.",
     }),
     defineField({
       name: "heroSubtitle",
@@ -24,6 +24,12 @@ export const aboutPageType = defineType({
       rows: 3,
       initialValue:
         "Nanosocials is collaboration infrastructure designed to turn fragmented creator attention into coordinated, high-impact campaign distribution across Africa.",
+    }),
+    defineField({
+      name: "foundationHeading",
+      title: "Our Foundation Section Heading",
+      type: "string",
+      initialValue: "ONE BRIEF IN. A WALL OF CREATORS OUT.",
     }),
     defineField({
       name: "pillars",

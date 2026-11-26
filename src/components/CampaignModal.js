@@ -75,7 +75,7 @@ export default function CampaignModal({ isOpen, onClose }) {
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="border-b border-[#1f1b1c] pb-3 mb-4">
                 <h3 className="nano-pixel text-xl sm:text-2xl text-white tracking-[0.04em] m-0">
-                  Open a campaign
+                  Create a campaign
                 </h3>
                 <p className="font-['Mona_Sans',sans-serif] text-xs sm:text-sm text-[#a9a4a0] mt-1 m-0">
                   Specify your parameters. We match graded creators and initialize your tracking rails.

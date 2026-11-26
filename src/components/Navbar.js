@@ -41,12 +41,12 @@ export default function Navbar({ onOpenCampaign }) {
             Log in
           </a>
           <a
-            href="https://app.nanosocials.com"
+            href="https://app.nanosocials.com/signup"
             target="_blank"
             rel="noopener noreferrer"
             className="nano-btn nano-btn--primary nano-btn--sm"
           >
-            <span className="hidden sm:inline">Open a campaign</span>
+            <span className="hidden sm:inline">Create a campaign</span>
             <span className="sm:hidden">Campaign</span>
             <ArrowRight className="w-4 h-4 ml-1" />
           </a>

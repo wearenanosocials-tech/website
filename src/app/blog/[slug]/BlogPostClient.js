@@ -6,7 +6,6 @@ import { PortableText } from "@portabletext/react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CampaignModal from "@/components/CampaignModal";
-import NinjaModal from "@/components/NinjaModal";
 
 // Pixel art 12x12 SVG icons
 const ICONS = {
@@ -79,7 +78,6 @@ function NanoWindow({ title, children, className = "" }) {
 
 export default function BlogPostClient({ post, relatedPosts }) {
   const [campaignModalOpen, setCampaignModalOpen] = useState(false);
-  const [ninjaModalOpen, setNinjaModalOpen] = useState(false);
   const [copied, setCopied] = useState(false);
 
   const handleCopyLink = () => {
@@ -94,7 +92,6 @@ export default function BlogPostClient({ post, relatedPosts }) {
     <main className="min-h-screen bg-[#0c0a0b] text-[#ffffff] font-sans nano-page relative nano-grid">
       <Navbar
         onOpenCampaign={() => setCampaignModalOpen(true)}
-        onOpenNinja={() => setNinjaModalOpen(true)}
       />
 
       {/* -------------------- BREADCRUMB & HEADER -------------------- */}
@@ -431,19 +428,21 @@ export default function BlogPostClient({ post, relatedPosts }) {
                 </p>
               </div>
               <div className="flex flex-wrap gap-3">
-                <button
-                  onClick={() => setCampaignModalOpen(true)}
+                <a
+                  href="https://app.nanosocials.com/signup"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="nano-btn nano-btn--primary nano-notch-sm cursor-pointer"
                 >
-                  <span>Open a campaign</span>
+                  <span>Create a campaign</span>
                   <PixelIcon name="arrow-right" size={14} />
-                </button>
-                <button
-                  onClick={() => setNinjaModalOpen(true)}
+                </a>
+                <a
+                  href="https://app.nanosocials.com/signup"
                   className="nano-btn nano-btn--outline nano-notch-sm cursor-pointer"
                 >
                   <span className="nano-btn__in nano-notch-sm">Become a Ninja</span>
-                </button>
+                </a>
               </div>
             </div>
           </NanoFrame>
@@ -455,10 +454,6 @@ export default function BlogPostClient({ post, relatedPosts }) {
       <CampaignModal
         isOpen={campaignModalOpen}
         onClose={() => setCampaignModalOpen(false)}
-      />
-      <NinjaModal
-        isOpen={ninjaModalOpen}
-        onClose={() => setNinjaModalOpen(false)}
       />
     </main>
   );

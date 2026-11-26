@@ -3,7 +3,6 @@
 import { useState, useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import NinjaModal from "@/components/NinjaModal";
 import CampaignModal from "@/components/CampaignModal";
 
 // Pixel art 12x12 SVG icon paths matching retro tech aesthetic
@@ -353,7 +352,6 @@ function WindowImageSlider({ images, label = "photo", intervalMs = 3500 }) {
 }
 
 export default function CreatorsPage() {
-  const [ninjaModalOpen, setNinjaModalOpen] = useState(false);
   const [campaignModalOpen, setCampaignModalOpen] = useState(false);
 
   // The Ninja Path progression
@@ -377,7 +375,6 @@ export default function CreatorsPage() {
       {/* Navbar with active page 'For creators' */}
       <Navbar
         onOpenCampaign={() => setCampaignModalOpen(true)}
-        onOpenNinja={() => setNinjaModalOpen(true)}
       />
 
       {/* -------------------- SECTION 1: HERO -------------------- */}
@@ -394,13 +391,16 @@ export default function CreatorsPage() {
             Get chosen for your craft, get real brand work, get paid.
           </p>
           <div>
-            <button
-              onClick={() => setNinjaModalOpen(true)}
+            <a
+              href="https://app.nanosocials.com/signup"
               className="nano-btn nano-btn--primary nano-btn--lg nano-notch-sm inline-flex items-center gap-3 cursor-pointer"
             >
               <span>Become a Ninja</span>
               <PixelIcon name="arrow-right" size={16} />
-            </button>
+            </a>
+            <p className="mt-3 mb-0 text-sm text-[#a9a4a0]">
+              Create your account and link your socials once. That&apos;s the whole application.
+            </p>
           </div>
 
           {/* The Ninja Path Progress Bar */}
@@ -568,17 +568,17 @@ export default function CreatorsPage() {
         </div>
       </section>
 
-      {/* -------------------- SECTION 5: THIS IS A CLAN, NOT A QUEUE. -------------------- */}
+      {/* -------------------- SECTION 5: THE CLAN -------------------- */}
       <section className="max-w-[1280px] mx-auto py-24 px-4 sm:px-6 lg:px-12">
         <p className="nano-eyebrow mb-4 text-[#73887a] text-base tracking-[0.1em]">
           The clan
         </p>
         <h2 className="nano-pixel mb-4 font-normal text-3xl sm:text-4xl lg:text-[40px] leading-[1.1] tracking-[0.02em] text-[#ffffff]">
-          This is a clan,{" "}
-          <span className="nano-hl text-[#fed701]">not a queue.</span>
+          Pull up.{" "}
+          <span className="nano-hl text-[#fed701]">Your people are here.</span>
         </h2>
         <p className="mb-12 max-w-[640px] text-lg leading-[28px] text-[#a9a4a0]">
-          People who build like you do. You are in.
+          Somebody in here has fought the same bad lighting and second-guessed the same caption. Ask them anything.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -633,15 +633,18 @@ export default function CreatorsPage() {
                   <span className="nano-hl text-[#fed701]">Ready?</span>
                 </h2>
                 <p className="mb-7 text-lg leading-[28px] text-[#a9a4a0]">
-                  Get chosen for your craft, get real brand work, get paid.
+                  Create your account now. The next brief could have your name on it.
                 </p>
-                <button
-                  onClick={() => setNinjaModalOpen(true)}
+                <a
+                  href="https://app.nanosocials.com/signup"
                   className="nano-btn nano-btn--primary nano-btn--lg nano-notch-sm inline-flex items-center gap-3 cursor-pointer"
                 >
                   <span>Become a Ninja</span>
                   <PixelIcon name="arrow-right" size={16} />
-                </button>
+                </a>
+                <p className="mt-3 mb-0 text-sm text-[#a9a4a0]">
+                  Create your account and link your socials once. That&apos;s the whole application.
+                </p>
               </div>
             </div>
           </NanoFrame>
@@ -652,10 +655,6 @@ export default function CreatorsPage() {
       <Footer />
 
       {/* Modals */}
-      <NinjaModal
-        isOpen={ninjaModalOpen}
-        onClose={() => setNinjaModalOpen(false)}
-      />
       <CampaignModal
         isOpen={campaignModalOpen}
         onClose={() => setCampaignModalOpen(false)}

@@ -30,17 +30,17 @@ export default function ClosingCta({ onOpenCampaign }) {
                 </h2>
 
                 <p className="font-['Mona_Sans',sans-serif] text-base sm:text-lg leading-7 text-[#a9a4a0] mb-8">
-                  Stop buying posts you cannot measure. Open a campaign, pick your creators, and watch the numbers land in real time.
+                  Stop buying posts you cannot measure. Create a campaign, pick your creators, and watch the numbers land in real time.
                 </p>
 
                 <div className="flex flex-wrap items-center gap-4">
                   <a
-                    href="https://app.nanosocials.com"
+                    href="https://app.nanosocials.com/signup"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="nano-btn nano-btn--primary nano-btn--lg"
                   >
-                    <span>Open your first campaign</span>
+                    <span>Create your first campaign</span>
                     <ArrowRight className="w-5 h-5 ml-1" />
                   </a>
                   <Link

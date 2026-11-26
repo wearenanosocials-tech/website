@@ -7,7 +7,7 @@ export default function HowItWorks() {
   const steps = [
     {
       n: "01",
-      title: "Open a campaign",
+      title: "Create a campaign",
       icon: FileEdit,
       body: "Set the brief, the platforms, how many creators, the budget. Pick content, traffic, or both.",
     },

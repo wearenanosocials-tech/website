@@ -29,7 +29,7 @@ export default function Footer({ onOpenCampaign }) {
           </p>
 
           <p className="font-['Mona_Sans',sans-serif] text-sm sm:text-base leading-6 text-[#a9a4a0] m-0">
-            Nanosocials is a collaboration infrastructure for attention. Brands open campaigns, creators run them, everyone sees what moves.
+            Nanosocials is a collaboration infrastructure for attention. Brands create campaigns, creators run them, everyone sees what moves.
           </p>
         </div>
 

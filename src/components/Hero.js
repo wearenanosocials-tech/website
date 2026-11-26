@@ -83,12 +83,12 @@ export default function Hero({ onOpenCampaign }) {
 
           <div className="flex flex-wrap items-center justify-center gap-4">
             <a
-              href="https://app.nanosocials.com"
+              href="https://app.nanosocials.com/signup"
               target="_blank"
               rel="noopener noreferrer"
               className="nano-btn nano-btn--primary nano-btn--lg"
             >
-              <span>Open a campaign</span>
+              <span>Create a campaign</span>
               <ArrowRight className="w-5 h-5 ml-2" />
             </a>
             <a
